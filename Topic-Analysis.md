@@ -2,7 +2,7 @@ SciIE is a model that combines extractors for scientific entities, relations and
 The scientific entities (which are interesting in our case) are Task, Method, Metric, Material, Generic and OtherScientificTerm.
 Pretrained models can be downloaded to make predictions on new data.
 
-##Setup
+## Setup
 
 To run the tool, you can follow the instructions on the official bitbucket site: https://bitbucket.org/luanyi/scierc/src/master/ (also summarized in the following:)
 * install all needed requirements and download the repository
@@ -34,7 +34,7 @@ To run the tool, you can follow the instructions on the official bitbucket site:
     * the output json file will be re-written into another json file containing the document ID and a list of all NE-labels together with all words/ word groups in the document that are labeled with it
 
 
-##json-formats:
+## json-formats:
 --> input and output json-files contain one json-element (== one line) for each document, 
 	- a document is a list of sentences, where one sentence is a list of all tokens in the sentence
 input
