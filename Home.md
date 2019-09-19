@@ -1,7 +1,7 @@
 # BP-Athena Knowledgebase API
 
 To access the data saved in the database, the provided REST API can be used. It's possible to request all entities shown on the [[Database Scheme|Database Scheme]] page using the defined parameters.
-You can access the REST API [at this link](compjour.ukp.informatik.tu-darmstadt.de:8080).
+You can access the REST API [at this link](http://compjour.ukp.informatik.tu-darmstadt.de:8080/person/).
 
 ## API Specification
 
