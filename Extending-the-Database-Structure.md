@@ -30,4 +30,5 @@ If it's a many-tomany relation, a join-table has to be defined. You can define t
 	inverseJoinColumns = { @JoinColumn(name = "paperID") }
 	)
 ```
-Furthermore, you have to add the annotation `@Hierarchy(entityName = "string")` to the field, where `string` is the _lowercase_ name of the _other_ entity (in the example above, this would be `paper`). This annotation assures that the hierarchy between two models is correctly detected by our API.
+Furthermore, you have to add the annotation `@Hierarchy(entityName = "string")` to the field, where `string` is the _lowercase_ name of the _other_ entity (in the example above, this would be `paper`). This annotation assures that the hierarchy between two models is correctly detected by our API.\
+(Note: It is recommended to give object relationships a `@JsonIgnore` annotation. This prevents stack overflows while scraping big amounts of data.)
