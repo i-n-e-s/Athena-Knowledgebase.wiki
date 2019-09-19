@@ -38,9 +38,9 @@ To run the tool, you can follow the instructions on the official bitbucket site:
 --> input and output json-files contain one json-element (== one line) for each document, 
 	- a document is a list of sentences, where one sentence is a list of all tokens in the sentence
 input
-	{"clusters": [[],...,[]], "doc_key": "...", "ner": [[],...,[]], "relations": [[],...,[]], "sentences": [[],...,[]]}
+	{"clusters": `[`[`],...,`[`]`], "doc_key": "...", "ner": `[`[`],...,`[`]`], "relations": `[`[`],...,`[`]`], "sentences": `[`[`],...,`[`]`]}
 output
-	{"doc_key": "...", "ner": [[[3, 5, "Metric"],...], "relation": [[[11, 12, 1, 2, "USED-FOR"]]...]}
+	{"doc_key": "...", "ner": `[`[`[3, 5, "Metric"`],...`], "relation": `[`[`[11, 12, 1, 2, "USED-FOR"`]`]...`]}
 processed ouput
-	{"doc_key": " ", "task": [], "generic": [], "metric": [], "material": [], "otherscientificterm": [], "method": []}
+	{"doc_key": " ", "task": `[`], "generic": `[`], "metric": `[`], "material": `[`], "otherscientificterm": `[`], "method": `[`]}
 	
