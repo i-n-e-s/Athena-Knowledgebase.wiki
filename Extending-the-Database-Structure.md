@@ -15,7 +15,8 @@ Now you can add all the wanted fields to the table, like described above.
 To finish the class of the model you now have to designate a primary key (PK). You can do this by adding `@Id` to a field. This PK should have a unique value for each entry of the table.  
 Alternatively you can create a new field with the type `long` and add the annotations `@Id` and `@GeneratedValue(strategy = GenerationType.AUTO)`.  
 We recommend to mark the PK with an ID-suffix as naming convention to help identify these fields faster.  
-In order for the API to detect your new model, you have to add its class to the class array in the static initializer of `de.tudarmstadt.informatik.ukp.athena.knowledgebase.api.RequestVerifier`. The rest is done by the API automagically.  
+In order for the API to detect your new model, you have to add its class to the class array in the static initializer of `de.tudarmstadt.informatik.ukp.athena.knowledgebase.api.RequestVerifier`. The rest is done by the API automagically.
+For enum fields to be accessible by the database they also have to be added in the initialisier.     
 To finalise the table you have to create an access-class. This can be similar to the existing access-classes, except you have to change the parameter-types and return-types to your model-class. Now the table should be generated when you add your first entry.
 
 ## Adding/Changing a reference between two tables
