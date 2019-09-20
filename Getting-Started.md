@@ -20,10 +20,11 @@ The following list contains arguments that can be given to the jar file when sta
 
 - **-scrape-paper-author-event** Provide this argument to tell the program that you want to gather conference, event, paper and author information from the ACL website
 - **-scrape-acl18-info** Provide this argument to tell the program that you want to save information about the ACL 2018 conference from acl2018.org (this includes, among other things, the conference's name, location, and schedule)
-- **-beginYear=\<year>** Substitute `<year>` with the first year (inclusive) of which you want to store paper and author information from the ACL website. This argument has no effect without `-scrape-paper-author`. If this argument is not provided, the defaut will be 2018.
-- **-endYear=\<year>** Substitute `<year>` with the last year (inclusive) of which you want to store paper and author information from the ACL website. This argument has no effect without `-scrape-paper-author`. If this argument is not provided, the defaut will be 2018.
+- **-beginYear=\<year>** Substitute `<year>` with the first year (inclusive) of which you want to store paper and author information from the ACL website. This argument has no effect without `-scrape-paper-author-event`. If this argument is not provided, the defaut will be 2018.
+- **-endYear=\<year>** Substitute `<year>` with the last year (inclusive) of which you want to store paper and author information from the ACL website. This argument has no effect without `-scrape-paper-author-event`. If this argument is not provided, the defaut will be 2018.
 - **-conferences=\<conferenceList>** Substitute `<conferenceList>` with a comma separated list of conference abbreviations (found on https://aclanthology.info/). Any conference contained in this list will have its papers and authors saved into the database. Any conference _not_ in the list will _not_ have its papers and authors saved. If you don't provide this argument, all papers and authors of all conferences listed on the page  above will be included.
 Example: `-conferences=ACL,TACL,NACL`
+- **-parsePdf** Provide this argument together with `-scraper-paper-author-event` to save the pdf plain text to the database. At the first time models will be downloaded. This can take up to 7 hours. If this argument is not set the paper abstracts are fetched from [aclanthology.org](https://aclweb.org/anthology/) if available.   
 - **-insert-tags** Provide this argument to tell the program that you want to save information about the ACL 2018 conference from acl2018.org (this includes, among other things, the conference's name, location, and schedule)
 
 
