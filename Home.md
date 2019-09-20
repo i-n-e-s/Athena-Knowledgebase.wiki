@@ -60,7 +60,7 @@ For further API requests that are available but do not follow the scheme above, 
 7:	TALK\
 8:	TUTORIAL\
 9:	WELCOME\
-10:	WORKSHOP\
+10:	WORKSHOP
 
 ### Tag Categories
 0:	TASK\
@@ -68,4 +68,4 @@ For further API requests that are available but do not follow the scheme above, 
 2:	METRIC\
 3:	MATERIAL\
 4:	METHOD\
-5:	OTHERSCIENTIFICTERM\
+5:	OTHERSCIENTIFICTERM
