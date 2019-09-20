@@ -14,7 +14,7 @@ What follows is a simple example of a GET request:\
 In it, we search for a person entity (=author), whose attributes "fullName" and "birth" correspond to the values specified.
 
 ---
-For a more elaborate example consider the following request: \
+### For a more elaborate example consider the following request: \
 `/tag:name=vogon+poetry/person:fullName=Daniel+Klingbein&obit=1993+05+22`\
 Here we are looking for a paper entity which has the tag of "vogon poetry". This is the first part of the request which filters the result set to only contain papers with that very topic. Since papers and persons have a hierarchical relationship (please note that most relationships, unlike paper <-> author, are unidirectional, for further information see the [[Database Scheme|Database Scheme]] page) the search can be narrowed down even further. We are now searching for persons named "Daniel Klingbein" who died on the 22nd of May, 1993. The type of objects returned is determined by the entity specified after the last "/" symbol. (Note: The topic property of a paper is usually not set. The tag property has to be filled explicitly. See Chapter [[Topic Analysis|Topic Analysis]].
 ---
