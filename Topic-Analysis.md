@@ -48,4 +48,4 @@ To run the tool, you can follow the instructions on the official bitbucket site:
 
 ## generating tags
 
-By calling the project's jar file with parameter *-insert-tags* the proccessed output json file named "" found in is read and the respective tags are saved into the database. Every line of the document resembles one paper identified by "doc_key" as its paperID. If the paperID is not found the line is skipped. 
+By calling the project's jar file with parameter *-insert-tags* the processed output json file named "outputProcessed.json" found in the projects resource folder is read and the respective tags are saved into the database. Every line of the document resembles one paper identified by "doc_key" as its paperID. If the paperID is not found the line is skipped. 
