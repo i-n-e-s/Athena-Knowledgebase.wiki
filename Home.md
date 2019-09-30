@@ -40,6 +40,10 @@ The name to use in front of the colon is the entity name as shown on the [[Datab
 The attributes that can be included in the request are the fields in the respective entity class.\
 The values of the attributes are given by their type. EventCategory is a single digit (for the meaning see below), LocalDate requires 3 numbers and LocalDateTime requires 5 numbers.
 
+---
+Sometimes it can be hard to know the exact name of a paper or spelling of a author's name. For the firstname, the lastname and the fullname attribute of a person and for the title attribute of papers a wildcard system is implemented. If no entry with the searched attribute is found the next nearest entry is selected. The selection is basted on the Needleman-Wunsch algorithm. If a specified thresh hold is not met nothing is returned.      
+
+
 For further API requests that are available but do not follow the scheme above, please see the [[Special API Requests|Special API Requests]] page.
 
 ### Legend
