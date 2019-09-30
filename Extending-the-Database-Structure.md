@@ -5,7 +5,7 @@ If you want to extend/change the database, you probably want to do one of the fo
 - Create a new reference/change between two tables
 
 ## Adding a new field
-To add a new field to an existing table you simply have to add a field and the corresponding getter and setter to the class which represents the table (they are usually named similar to the table). Additionally, you have to add the annotation `@Column(name = "string")` from `javax.persistence` to said field, where `string` is the name of the field in the database. After restarting the database you should have your new column in place. We recommend to only use simple the simple Java data-types, which are described [here](https://www.objectdb.com/java/jpa/entity/types#Simple_Java_Data_Types_). This helps to maintain a clean database.
+To add a new field to an existing table you simply have to add a field and the corresponding getter and setter to the class which represents the table (they are usually named similar to the table). Additionally, you have to add the annotation `@Column(name = "string")` from `javax.persistence` to said field, where `string` is the name of the field in the database. After restarting the database you should have your new column in place. We recommend to only use the simple Java data-types, which are described [here](https://www.objectdb.com/java/jpa/entity/types#Simple_Java_Data_Types_). This helps to maintain a clean database.
 If you want to know more about the possibilities to specify what should be possible in the column, take a look [here](https://javaee.github.io/javaee-spec/javadocs/javax/persistence/Column.html)
 
 ## Adding a new table
